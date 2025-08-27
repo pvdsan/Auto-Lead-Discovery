@@ -1,0 +1,25 @@
+{
+  "categories": [
+    "plumber",
+    "electrician", 
+    "hvac",
+    "locksmith",
+    "handyman",
+    "carpenter",
+    "painter",
+    "roofing",
+    "general contractor",
+    "construction"
+  ],
+  "cities": [
+    "Austin, TX",
+    "Atlanta, GA",
+    "Charlotte, NC"
+  ],
+  "max_no_website": 20,
+  "headless": true,
+  "scroll_steps": 30,
+  "database_path": "data/leads.db",
+  "export_csv": "data/all_leads.csv",
+  "export_no_website_csv": "data/no_website_leads.csv"
+}
